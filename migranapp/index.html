@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>MigrañApp – Política de Privacidad</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Política de privacidad de MigrañApp: todos los datos de salud se guardan únicamente en tu dispositivo. Sin cuentas, sin servidores, sin analítica, sin publicidad." />
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+      max-width: 42rem;
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #3A2E24;
+      background: #F3E9D2;
+    }
+    h1 { font-size: 1.75rem; margin: 0 0 .25rem; }
+    h2 { font-size: 1.15rem; margin: 2.25rem 0 .5rem; border-bottom: 1px solid #C9B892; padding-bottom: .3rem; }
+    .meta { color: #6E5B48; font-size: .9rem; margin: 0 0 1.5rem; }
+    .lang { font-size: .9rem; margin-bottom: 2rem; }
+    ul { padding-left: 1.25rem; }
+    li { margin: .35rem 0; }
+    a { color: #6E4E82; }
+    code { background: #EEE3C9; padding: .1rem .3rem; border-radius: 3px; font-size: .9em; }
+    .callout {
+      background: #EEE3C9;
+      border-left: 4px solid #6E4E82;
+      padding: .9rem 1rem;
+      border-radius: 4px;
+      margin: 1.25rem 0;
+    }
+    footer { margin-top: 3rem; font-size: .85rem; color: #6E5B48; border-top: 1px solid #C9B892; padding-top: 1rem; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #EDE3D0; background: #241C15; }
+      h2 { border-color: #5C4A38; }
+      .meta, footer { color: #B9A992; }
+      .callout, code { background: #322619; }
+      footer { border-color: #5C4A38; }
+      a { color: #C4A6DA; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Política de Privacidad — MigrañApp</h1>
+    <p class="meta">
+      Aplicación: <strong>MigrañApp — Diario de una Migraña</strong> (<code>com.blackraven.migranapp</code>)<br />
+      Última actualización: 27 de julio de 2026 · Vigente desde: 27 de julio de 2026
+    </p>
+    <p class="lang"><a href="./en.html">Read this policy in English →</a></p>
+
+    <div class="callout">
+      <strong>En una frase:</strong> MigrañApp guarda todo lo que registrás únicamente en tu
+      teléfono. No hay cuentas, no hay servidores, no hay publicidad ni analítica, y nadie
+      —incluido el desarrollador— puede ver tus datos. Lo único que sale del dispositivo es
+      lo que vos mismo elegís exportar y compartir.
+    </div>
+
+    <h2>1. Quién es responsable</h2>
+    <p>
+      MigrañApp es desarrollada y publicada por <strong>Black Raven Dev</strong> (desarrollador
+      independiente). Para cualquier consulta sobre esta política o sobre tus datos, escribí a
+      <a href="mailto:srblackravendev@gmail.com">srblackravendev@gmail.com</a>.
+    </p>
+
+    <h2>2. Qué datos maneja la app</h2>
+    <p>
+      MigrañApp es un diario de migrañas. Vos ingresás la información y la app la guarda para
+      mostrártela después. Los datos que podés registrar son:
+    </p>
+    <ul>
+      <li><strong>Datos de salud</strong> (categoría sensible): presencia e intensidad de migraña o dolor de cabeza, duración, tipo de dolor y zona de la cabeza; síntomas (aura visual y sensorial, náuseas, vómitos, mareo, fotofobia, fonofobia, rigidez de cuello, fatiga, dificultad para concentrarse); horas y calidad de sueño; vasos de agua; nivel de estrés y estado de ánimo; medicación tomada, horario y efectividad; posibles desencadenantes alimentarios y ambientales; y notas libres que escribas.</li>
+      <li><strong>Datos del ciclo menstrual</strong> (categoría sensible): fecha de la última menstruación, duración promedio del ciclo y duración promedio del período.</li>
+      <li><strong>Datos de perfil</strong>: un nombre (opcional, podés dejarlo vacío o poner un apodo), edad, idioma preferido, y tus preferencias de la app (hora del recordatorio, valores de autocompletado, forma de ver el registro diario).</li>
+    </ul>
+    <p>
+      MigrañApp <strong>no</strong> recopila identificadores de publicidad, ubicación, contactos,
+      cámara, micrófono, lista de aplicaciones instaladas, ni datos de uso o diagnóstico.
+    </p>
+
+    <h2>3. Dónde se guardan y quién puede acceder</h2>
+    <p>
+      Toda la información se guarda en una base de datos SQLite (<code>migrana.db</code>) dentro
+      del almacenamiento privado de la aplicación en tu dispositivo. Ese almacenamiento es de uso
+      exclusivo de MigrañApp: el sistema operativo Android impide que otras aplicaciones lo lean.
+    </p>
+    <p>
+      No existe ningún servidor ni base de datos remota asociada a esta app. El desarrollador
+      <strong>no tiene ninguna forma técnica de acceder a tus registros</strong>.
+    </p>
+    <p>
+      La app está configurada con <code>allowBackup="false"</code>, lo que significa que Android
+      <strong>no</strong> copia tu diario a la copia de seguridad automática de Google Drive.
+      La contrapartida es que, si cambiás de teléfono o desinstalás la app, tus datos no se
+      restauran solos: para eso existe la exportación manual descrita en la sección 5.
+    </p>
+
+    <h2>4. Qué NO hace MigrañApp</h2>
+    <ul>
+      <li>No requiere ni permite crear una cuenta, ni pide correo electrónico o teléfono.</li>
+      <li>No envía tus datos a ningún servidor, propio o de terceros.</li>
+      <li>No incluye herramientas de analítica, telemetría ni seguimiento de comportamiento.</li>
+      <li>No muestra publicidad ni integra redes publicitarias.</li>
+      <li>No vende, alquila ni comparte tus datos con terceros. No hay terceros involucrados.</li>
+      <li>No realiza compras dentro de la aplicación.</li>
+    </ul>
+    <p>
+      Nota técnica sobre el permiso de Internet: la app declara el permiso
+      <code>android.permission.INTERNET</code> porque es un requisito de la plataforma
+      React Native sobre la que está construida. <strong>MigrañApp no realiza ninguna petición
+      de red</strong> durante su uso normal.
+    </p>
+
+    <h2>5. Cuándo salen datos del dispositivo</h2>
+    <p>
+      Solamente cuando vos lo pedís de forma explícita. La app ofrece dos exportaciones, ambas
+      iniciadas por vos:
+    </p>
+    <ul>
+      <li><strong>Informe para el neurólogo (PDF)</strong>: genera un resumen del rango de fechas que elijas y abre el menú de compartir de Android para que decidas qué hacer con el archivo.</li>
+      <li><strong>Copia de seguridad (JSON)</strong>: exporta todos tus registros a un archivo y abre el mismo menú de compartir. También podés restaurar tus datos seleccionando un archivo de copia previo.</li>
+    </ul>
+    <p>
+      En ambos casos, MigrañApp entrega el archivo a la aplicación que elijas (correo, mensajería,
+      Drive, almacenamiento local, etc.). A partir de ese momento el archivo queda fuera del
+      control de MigrañApp y se rige por la política de privacidad de la aplicación de destino
+      y por lo que vos hagas con él. Recomendamos tratar esos archivos con cuidado, ya que
+      contienen información de salud.
+    </p>
+
+    <h2>6. Permisos que solicita la app</h2>
+    <ul>
+      <li><strong>Notificaciones</strong> (<code>POST_NOTIFICATIONS</code>): solo si activás el recordatorio diario. El recordatorio se programa localmente en tu dispositivo mediante el sistema de alarmas de Android. No hay notificaciones push ni ningún servidor que las envíe, y la notificación no contiene datos de tus registros.</li>
+      <li><strong>Vibración</strong> (<code>VIBRATE</code>): para el aviso del recordatorio diario.</li>
+      <li><strong>Lectura y escritura de almacenamiento</strong> (solo en Android 12 y anteriores): necesario para guardar y seleccionar los archivos de informe y de copia de seguridad. En Android 13 y posteriores no se solicita.</li>
+      <li><strong>Internet</strong>: declarado por requisito de la plataforma, sin uso efectivo (ver sección 4).</li>
+    </ul>
+
+    <h2>7. Conservación y eliminación de tus datos</h2>
+    <ul>
+      <li>Tus registros se conservan en el dispositivo hasta que vos los borres. No hay caducidad automática.</li>
+      <li>Podés eliminar cualquier día registrado desde la pantalla de Historial.</li>
+      <li>Podés eliminar todo de una vez desinstalando MigrañApp: Android borra el almacenamiento privado de la app, incluida la base de datos, de forma permanente.</li>
+      <li>Como no existe ninguna copia en servidores, no hay nada que solicitar al desarrollador para que sea borrado: el borrado es inmediato y está enteramente en tus manos.</li>
+    </ul>
+
+    <h2>8. Menores de edad</h2>
+    <p>
+      MigrañApp no está dirigida a menores de 13 años y no recopila conscientemente información
+      de menores. La app no tiene forma de identificar a sus usuarios, ya que no utiliza cuentas
+      ni identificadores.
+    </p>
+
+    <h2>9. Seguridad</h2>
+    <p>
+      Los datos se protegen mediante el aislamiento de aplicaciones (sandbox) y el cifrado de
+      almacenamiento que provee Android. Como ninguna información se transmite por red, no
+      existe exposición durante el tránsito. Te recomendamos mantener el bloqueo de pantalla
+      del dispositivo activado, ya que es la principal barrera de acceso a tu diario.
+    </p>
+
+    <h2>10. Cambios en esta política</h2>
+    <p>
+      Si esta política cambia, se actualizará esta misma página junto con la fecha de
+      "Última actualización" que figura al comienzo. Si en el futuro una versión de la app
+      llegara a incorporar alguna funcionalidad que transmita datos, se anunciará aquí y se
+      solicitará tu consentimiento explícito dentro de la aplicación antes de activarla.
+    </p>
+
+    <h2>11. Contacto</h2>
+    <p>
+      Consultas, dudas o reclamos sobre privacidad:
+      <a href="mailto:srblackravendev@gmail.com">srblackravendev@gmail.com</a>.
+    </p>
+
+    <footer>
+      MigrañApp — Diario de una Migraña · <code>com.blackraven.migranapp</code><br />
+      Esta política se publica para cumplir con los requisitos de la ficha de Google Play Store.
+    </footer>
+  </main>
+</body>
+</html>

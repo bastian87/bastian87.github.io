@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>MigrañApp – Privacy Policy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="MigrañApp privacy policy: all health data stays on your device. No accounts, no servers, no analytics, no ads." />
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+      max-width: 42rem;
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #3A2E24;
+      background: #F3E9D2;
+    }
+    h1 { font-size: 1.75rem; margin: 0 0 .25rem; }
+    h2 { font-size: 1.15rem; margin: 2.25rem 0 .5rem; border-bottom: 1px solid #C9B892; padding-bottom: .3rem; }
+    .meta { color: #6E5B48; font-size: .9rem; margin: 0 0 1.5rem; }
+    .lang { font-size: .9rem; margin-bottom: 2rem; }
+    ul { padding-left: 1.25rem; }
+    li { margin: .35rem 0; }
+    a { color: #6E4E82; }
+    code { background: #EEE3C9; padding: .1rem .3rem; border-radius: 3px; font-size: .9em; }
+    .callout {
+      background: #EEE3C9;
+      border-left: 4px solid #6E4E82;
+      padding: .9rem 1rem;
+      border-radius: 4px;
+      margin: 1.25rem 0;
+    }
+    footer { margin-top: 3rem; font-size: .85rem; color: #6E5B48; border-top: 1px solid #C9B892; padding-top: 1rem; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #EDE3D0; background: #241C15; }
+      h2 { border-color: #5C4A38; }
+      .meta, footer { color: #B9A992; }
+      .callout, code { background: #322619; }
+      footer { border-color: #5C4A38; }
+      a { color: #C4A6DA; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — MigrañApp</h1>
+    <p class="meta">
+      App: <strong>MigrañApp — Migraine Diary</strong> (<code>com.blackraven.migranapp</code>)<br />
+      Last updated: 27 July 2026 · Effective: 27 July 2026
+    </p>
+    <p class="lang"><a href="./index.html">Leer esta política en español →</a></p>
+
+    <div class="callout">
+      <strong>In one sentence:</strong> MigrañApp keeps everything you log on your phone only.
+      There are no accounts, no servers, no ads and no analytics, and nobody — including the
+      developer — can see your data. The only thing that ever leaves your device is what you
+      explicitly choose to export and share.
+    </div>
+
+    <h2>1. Who is responsible</h2>
+    <p>
+      MigrañApp is developed and published by <strong>Black Raven Dev</strong> (independent
+      developer). For any question about this policy or about your data, write to
+      <a href="mailto:srblackravendev@gmail.com">srblackravendev@gmail.com</a>.
+    </p>
+
+    <h2>2. What data the app handles</h2>
+    <p>
+      MigrañApp is a migraine diary. You enter the information and the app stores it so it can
+      show it back to you later. The data you can record is:
+    </p>
+    <ul>
+      <li><strong>Health data</strong> (sensitive category): whether you had a migraine or headache, its intensity, duration, pain type and head region; symptoms (visual and sensory aura, nausea, vomiting, dizziness, photophobia, phonophobia, neck stiffness, fatigue, difficulty concentrating); sleep hours and quality; glasses of water; stress level and mood; medication taken, time and effectiveness; possible dietary and environmental triggers; and any free-text notes you write.</li>
+      <li><strong>Menstrual cycle data</strong> (sensitive category): last menstrual period date, average cycle length and average period length.</li>
+      <li><strong>Profile data</strong>: a name (optional — you may leave it blank or use a nickname), age, preferred language, and your app preferences (reminder time, autofill values, daily-entry layout).</li>
+    </ul>
+    <p>
+      MigrañApp does <strong>not</strong> collect advertising identifiers, location, contacts,
+      camera, microphone, installed-app lists, or any usage or diagnostic data.
+    </p>
+
+    <h2>3. Where it is stored and who can access it</h2>
+    <p>
+      All information is stored in a SQLite database (<code>migrana.db</code>) inside the app's
+      private storage on your device. That storage belongs exclusively to MigrañApp: Android
+      prevents other apps from reading it.
+    </p>
+    <p>
+      There is no server or remote database associated with this app. The developer
+      <strong>has no technical means of accessing your records</strong>.
+    </p>
+    <p>
+      The app is configured with <code>allowBackup="false"</code>, which means Android does
+      <strong>not</strong> copy your diary into Google Drive's automatic backup. The trade-off is
+      that if you switch phones or uninstall the app, your data will not restore by itself — that
+      is what the manual export in section 5 is for.
+    </p>
+
+    <h2>4. What MigrañApp does not do</h2>
+    <ul>
+      <li>It does not require or allow creating an account, and never asks for an email address or phone number.</li>
+      <li>It does not send your data to any server, first-party or third-party.</li>
+      <li>It contains no analytics, telemetry or behavioural tracking tools.</li>
+      <li>It shows no advertising and integrates no ad networks.</li>
+      <li>It does not sell, rent or share your data with third parties. There are no third parties involved.</li>
+      <li>It contains no in-app purchases.</li>
+    </ul>
+    <p>
+      Technical note about the Internet permission: the app declares
+      <code>android.permission.INTERNET</code> because the React Native platform it is built on
+      requires it. <strong>MigrañApp makes no network requests</strong> during normal use.
+    </p>
+
+    <h2>5. When data leaves the device</h2>
+    <p>
+      Only when you explicitly ask for it. The app offers two exports, both started by you:
+    </p>
+    <ul>
+      <li><strong>Neurologist report (PDF)</strong>: builds a summary of the date range you pick and opens the Android share sheet so you decide what to do with the file.</li>
+      <li><strong>Backup (JSON)</strong>: exports all of your records to a file and opens the same share sheet. You can also restore your data by selecting a previously exported backup file.</li>
+    </ul>
+    <p>
+      In both cases MigrañApp hands the file to whichever app you choose (email, messaging,
+      Drive, local storage, and so on). From that moment the file is outside MigrañApp's control
+      and is governed by the destination app's privacy policy and by what you do with it. Please
+      handle those files carefully — they contain health information.
+    </p>
+
+    <h2>6. Permissions the app requests</h2>
+    <ul>
+      <li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>): only if you turn on the daily reminder. The reminder is scheduled locally on your device through Android's alarm system. There are no push notifications and no server sending them, and the notification contains none of your logged data.</li>
+      <li><strong>Vibration</strong> (<code>VIBRATE</code>): for the daily reminder alert.</li>
+      <li><strong>Storage read and write</strong> (Android 12 and earlier only): needed to save and pick the report and backup files. Not requested on Android 13 and later.</li>
+      <li><strong>Internet</strong>: declared as a platform requirement, with no actual use (see section 4).</li>
+    </ul>
+
+    <h2>7. Retention and deletion of your data</h2>
+    <ul>
+      <li>Your records stay on the device until you delete them. Nothing expires automatically.</li>
+      <li>You can delete any logged day from the History screen.</li>
+      <li>You can delete everything at once by uninstalling MigrañApp: Android permanently erases the app's private storage, including the database.</li>
+      <li>Because no copy exists on any server, there is nothing to request from the developer for deletion — deletion is immediate and entirely in your hands.</li>
+    </ul>
+
+    <h2>8. Children</h2>
+    <p>
+      MigrañApp is not directed at children under 13 and does not knowingly collect information
+      from children. The app has no way of identifying its users, since it uses no accounts and
+      no identifiers.
+    </p>
+
+    <h2>9. Security</h2>
+    <p>
+      Data is protected by Android's application sandbox and storage encryption. Because no
+      information is transmitted over a network, there is no exposure in transit. We recommend
+      keeping your device's screen lock enabled, as it is the main barrier protecting your diary.
+    </p>
+
+    <h2>10. Changes to this policy</h2>
+    <p>
+      If this policy changes, this page will be updated along with the "Last updated" date shown
+      at the top. If a future version of the app were ever to add a feature that transmits data,
+      it will be announced here and your explicit consent will be requested inside the app before
+      it is enabled.
+    </p>
+
+    <h2>11. Contact</h2>
+    <p>
+      Questions, concerns or complaints about privacy:
+      <a href="mailto:srblackravendev@gmail.com">srblackravendev@gmail.com</a>.
+    </p>
+
+    <footer>
+      MigrañApp — Migraine Diary · <code>com.blackraven.migranapp</code><br />
+      This policy is published to satisfy the Google Play Store listing requirements.
+    </footer>
+  </main>
+</body>
+</html>
