@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <title>MigrañApp – Política de Privacidad</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Política de privacidad de MigrañApp: todos los datos de salud se guardan únicamente en tu dispositivo. Sin cuentas, sin servidores, sin analítica, sin publicidad." />
+  <meta name="description" content="Política de privacidad de MigrañApp: todos los datos de salud se guardan únicamente en tu dispositivo. Sin cuentas, sin servidores, sin analítica, y sin anuncios salvo uno que podés elegir mirar." />
   <style>
     :root { color-scheme: light dark; }
     body {
@@ -52,9 +52,12 @@
 
     <div class="callout">
       <strong>En una frase:</strong> MigrañApp guarda todo lo que registrás únicamente en tu
-      teléfono. No hay cuentas, no hay servidores, no hay publicidad ni analítica, y nadie
-      —incluido el desarrollador— puede ver tus datos. Lo único que sale del dispositivo es
-      lo que vos mismo elegís exportar y compartir.
+      teléfono. No hay cuentas, no hay servidores, no hay analítica, y nadie —incluido el
+      desarrollador— puede ver tus datos. Lo único que sale del dispositivo es lo que vos mismo
+      elegís exportar y compartir. La app ofrece una compra única opcional, procesada por Google
+      Play y detallada en la <a href="#compras">sección 5</a>, y un anuncio opcional que solo
+      aparece si vos lo pedís (<a href="#publicidad">sección 6</a>); tus registros de salud
+      siguen sin salir del dispositivo.
     </div>
 
     <h2>1. Quién es responsable</h2>
@@ -101,9 +104,7 @@
       <li>No requiere ni permite crear una cuenta, ni pide correo electrónico o teléfono.</li>
       <li>No envía tus datos a ningún servidor, propio o de terceros.</li>
       <li>No incluye herramientas de analítica, telemetría ni seguimiento de comportamiento.</li>
-      <li>No muestra publicidad ni integra redes publicitarias.</li>
       <li>No vende, alquila ni comparte tus datos con terceros. No hay terceros involucrados.</li>
-      <li>No realiza compras dentro de la aplicación.</li>
     </ul>
     <p>
       Nota técnica sobre el permiso de Internet: la app declara el permiso
@@ -112,7 +113,67 @@
       de red</strong> durante su uso normal.
     </p>
 
-    <h2>5. Cuándo salen datos del dispositivo</h2>
+    <h2 id="compras">5. Compras dentro de la app</h2>
+    <p>
+      MigrañApp ofrece una compra única y opcional, <strong>MigrañApp Plus</strong>, que
+      desbloquea análisis adicionales, un informe más completo y la exportación a CSV. No es una
+      suscripción: se paga una sola vez.
+    </p>
+    <ul>
+      <li>
+        El pago lo procesa <strong>Google Play</strong>. MigrañApp nunca ve ni guarda los datos
+        de tu tarjeta ni ningún dato de pago.
+      </li>
+      <li>
+        Para saber si ya compraste Plus, la app le pregunta a Google Play qué compras tiene esta
+        cuenta de Google. Esa consulta viaja a Google, no a un servidor nuestro.
+      </li>
+      <li>
+        En esa consulta <strong>no se envía ningún dato de tu diario</strong>: ni migrañas, ni
+        síntomas, ni ciclo menstrual, ni medicación, ni notas.
+      </li>
+      <li>No se crea ninguna cuenta en MigrañApp.</li>
+      <li>El resultado se guarda en tu teléfono para que Plus siga funcionando sin conexión.</li>
+    </ul>
+
+    <h2 id="publicidad">6. Publicidad</h2>
+    <p>
+      MigrañApp <strong>no muestra anuncios en ninguna pantalla</strong>. El único anuncio que
+      existe es opcional: si querés desbloquear una función de Plus por un día sin comprarla,
+      podés elegir mirar un video corto. Si nunca tocás ese botón, la app nunca pide un anuncio
+      ni se conecta a la red por este motivo.
+    </p>
+    <ul>
+      <li>El proveedor es <strong>Google AdMob</strong>.</li>
+      <li>
+        Los anuncios se piden siempre <strong>sin personalizar</strong>: Google no usa este uso
+        para construir un perfil publicitario tuyo.
+      </li>
+      <li>
+        Cuando pedimos un anuncio, Google recibe el identificador de publicidad del dispositivo,
+        datos básicos del equipo y de la red, y la ubicación aproximada que deduce de tu IP.
+      </li>
+      <li>
+        <strong>Nunca se envía contenido de tu diario</strong>: ni migrañas, ni síntomas, ni
+        ciclo menstrual, ni medicación, ni notas. La petición solo lleva el identificador del
+        bloque de anuncios.
+      </li>
+      <li>
+        En la Unión Europea y el Reino Unido, antes del primer anuncio se te pide consentimiento
+        mediante el formulario certificado de Google. Podés cambiarlo cuando quieras en
+        <em>Perfil → Datos y privacidad → Opciones de privacidad de anuncios</em>.
+      </li>
+      <li>
+        Con MigrañApp Plus la opción de anuncios desaparece por completo.
+      </li>
+      <li>
+        Más información sobre cómo Google trata estos datos:
+        <a href="https://policies.google.com/technologies/partner-sites">
+          policies.google.com/technologies/partner-sites</a>.
+      </li>
+    </ul>
+
+    <h2>7. Cuándo salen datos del dispositivo</h2>
     <p>
       Solamente cuando vos lo pedís de forma explícita. La app ofrece dos exportaciones, ambas
       iniciadas por vos:
@@ -129,7 +190,7 @@
       contienen información de salud.
     </p>
 
-    <h2>6. Permisos que solicita la app</h2>
+    <h2>8. Permisos que solicita la app</h2>
     <ul>
       <li><strong>Notificaciones</strong> (<code>POST_NOTIFICATIONS</code>): solo si activás el recordatorio diario. El recordatorio se programa localmente en tu dispositivo mediante el sistema de alarmas de Android. No hay notificaciones push ni ningún servidor que las envíe, y la notificación no contiene datos de tus registros.</li>
       <li><strong>Vibración</strong> (<code>VIBRATE</code>): para el aviso del recordatorio diario.</li>
@@ -137,7 +198,7 @@
       <li><strong>Internet</strong>: declarado por requisito de la plataforma, sin uso efectivo (ver sección 4).</li>
     </ul>
 
-    <h2>7. Conservación y eliminación de tus datos</h2>
+    <h2>9. Conservación y eliminación de tus datos</h2>
     <ul>
       <li>Tus registros se conservan en el dispositivo hasta que vos los borres. No hay caducidad automática.</li>
       <li>Podés eliminar cualquier día registrado desde la pantalla de Historial.</li>
@@ -145,14 +206,14 @@
       <li>Como no existe ninguna copia en servidores, no hay nada que solicitar al desarrollador para que sea borrado: el borrado es inmediato y está enteramente en tus manos.</li>
     </ul>
 
-    <h2>8. Menores de edad</h2>
+    <h2>10. Menores de edad</h2>
     <p>
       MigrañApp no está dirigida a menores de 13 años y no recopila conscientemente información
       de menores. La app no tiene forma de identificar a sus usuarios, ya que no utiliza cuentas
       ni identificadores.
     </p>
 
-    <h2>9. Seguridad</h2>
+    <h2>11. Seguridad</h2>
     <p>
       Los datos se protegen mediante el aislamiento de aplicaciones (sandbox) y el cifrado de
       almacenamiento que provee Android. Como ninguna información se transmite por red, no
@@ -160,7 +221,7 @@
       del dispositivo activado, ya que es la principal barrera de acceso a tu diario.
     </p>
 
-    <h2>10. Cambios en esta política</h2>
+    <h2>12. Cambios en esta política</h2>
     <p>
       Si esta política cambia, se actualizará esta misma página junto con la fecha de
       "Última actualización" que figura al comienzo. Si en el futuro una versión de la app
@@ -168,7 +229,7 @@
       solicitará tu consentimiento explícito dentro de la aplicación antes de activarla.
     </p>
 
-    <h2>11. Contacto</h2>
+    <h2>13. Contacto</h2>
     <p>
       Consultas, dudas o reclamos sobre privacidad:
       <a href="mailto:srblackravendev@gmail.com">srblackravendev@gmail.com</a>.
